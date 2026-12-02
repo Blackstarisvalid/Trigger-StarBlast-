@@ -1,1 +1,1 @@
-# Trigger-StarBlast-
+Copyright © 2026 BlackStar All Rights Reserved. Reproduction, modification and reposting of the contents of this script is strictly prohibited
